@@ -53,7 +53,7 @@ MyExpoCard/
 
 1. **Clone repositori ini**
    ```bash
-   git clone [https://github.com/BryanSL32/my-expo-card.git](https://github.com/BryanSL32/my-expo-card.git)
+   git clone [https://github.com/BryanSL32/my-expo-card.git]
    ```
 
 2. **Masuk ke direktori proyek**
